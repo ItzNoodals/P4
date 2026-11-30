@@ -95,3 +95,18 @@ header {
 		margin: .75em 1em;
 	}
 }
+
+section {
+	h3 {
+		margin-top: 0.5em;
+		text-align: center;
+	}
+
+	.form-group {
+		margin-bottom: 1em;
+	}
+
+	.btn {
+		margin-bottom: 1em;
+	}
+}
