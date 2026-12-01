@@ -95,3 +95,44 @@ header {
 		margin: .75em 1em;
 	}
 }
+
+section {
+	h3 {
+		margin-top: 0.5em;
+		text-align: center;
+		margin-bottom: 0.5em;
+	}
+	
+	.divider {
+		border: none;
+  		border-bottom: 2px solid black;
+  		margin: 24px 0;
+	}
+
+	.image-stack img {
+ 		max-width: 30%;
+    	height: auto;
+	}
+
+	.top-image {
+		float: left;
+    	margin-left: 0.25em;
+		margin-right: 0.5em;
+	}	
+	
+	.bottom-image {
+		float: left;
+		margin-left: 0.25em;
+		margin-right: 0.5em;
+	}
+
+	.top-section,
+	.bottom-section {
+    	display: flow-root;
+    	margin-bottom: 1.5em;
+		
+		ul {
+			 list-style-position: inside;
+		}
+	}
+}

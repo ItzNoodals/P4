@@ -103,8 +103,14 @@ section {
 		margin-bottom: 0.5em;
 	}
 
+	.divider {
+		border: none;
+  		border-bottom: 2px solid black;
+  		margin: 24px 0;
+	}
+
 	.image-stack img {
- 		max-width: 37%;
+ 		max-width: 35%;
     	height: auto;
 	}
 
