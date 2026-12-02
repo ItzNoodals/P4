@@ -99,10 +99,13 @@ header {
 	}
 }
 
-h3 {
-	margin-top: 0.5em;
-	text-align: center;		
-	margin-bottom: 0.5em;
+main {
+	h3 {
+		margin-top: 0.5em;
+		text-align: center;		
+		margin-bottom: 0.5em;
+		width: 100%;
+	}
 }
 
 section {
