@@ -95,3 +95,57 @@ header {
 		margin: .75em 1em;
 	}
 }
+
+h3 {
+	margin-top: 0.5em;
+	text-align: center;
+	margin-bottom: 0.5em;
+}
+
+section {
+	display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+
+	h3 {
+		margin-top: 0.5em;
+		text-align: center;		
+		margin-bottom: 0.5em;
+		width: 100%;
+	}
+
+	.card-figure1,
+	.card-figure2,
+	.card-figure3,
+	.card-figure4 {
+		display: flex;
+		flex-direction: column;
+		max-width: 485px;
+		margin: 0; 
+		border: 1px solid #ddd;
+		border-radius: 8px;
+		overflow: hidden; 
+		background-color: #f9f9f9;
+		margin-bottom: 0.5em;
+	}
+
+	.card-figure1 img,
+	.card-figure2 img,
+	.card-figure3 img,
+	.card-figure4 img {
+ 		width: 100%;
+ 		height: auto;
+		display: block; 
+	}
+
+	.card-figure1 figcaption,
+	.card-figure2 figcaption,
+	.card-figure3 figcaption,
+	.card-figure4 figcaption {
+ 		padding: 10px 14px;
+ 		font-size: 0.9rem;
+ 		color: #444;
+ 		text-align: center;
+	}
+}
